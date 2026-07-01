@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>مراجعة الفعاليات - فرحة</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar admin-sidebar">
+
+      <div class="logo">
+        <img src="./images/logo.png" alt="فرحة" />
+      </div>
+
+      <nav class="menu">
+
+        <a href="./admin-dashboard.html" class="menu-link">
+          <span>▦</span>
+          لوحة التحكم
+        </a>
+
+        <a href="./review-events.html" class="menu-link active">
+          <span>▣</span>
+          الفعاليات
+        </a>
+
+        <a href="./users.html" class="menu-link">
+          <span>👥</span>
+          المستخدمين
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▦</span>
+          التصنيفات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▤</span>
+          التسجيلات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▥</span>
+          التقارير
+        </a>
+
+        <a href="./notifications.html" class="menu-link">
+          <span>🔔</span>
+          الإشعارات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>?</span>
+          الأسئلة الشائعة
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>⚙</span>
+          الإعدادات
+        </a>
+
+      </nav>
+
+      <button class="logout">تسجيل خروج</button>
+
+    </aside>
+
+    <!-- Content -->
+    <main class="content review-content">
+
+      <!-- Topbar -->
+      <header class="topbar">
+
+        <div class="user-area">
+          <img src="./images/Background%20(13).png" alt="أ. سارة محمد" />
+
+          <div class="user-text">
+            <strong>أ. سارة محمد</strong>
+            <small>مدير النظام</small>
+          </div>
+
+          <span class="arrow">⌄</span>
+
+          <button class="top-icon">✉</button>
+          <a href="./notifications.html" class="top-icon notification">🔔</a>
+        </div>
+
+        <div class="breadcrumb">
+          لوحة التحكم <span>›</span> الفعاليات <span>›</span> مراجعة الفعاليات
+        </div>
+
+      </header>
+
+      <!-- Header -->
+      <section class="review-head">
+
+        <div class="review-title-wrap">
+          <div class="title-icon">▣</div>
+
+          <div>
+            <h1>مراجعة الفعاليات</h1>
+            <p>مراجعة الفعاليات المقدمة من المنظمين قبل نشرها</p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Stats -->
+      <section class="review-stats">
+
+        <article class="review-stat-card">
+          <div class="review-stat-icon">
+            <img src="./images/Background%20(17).png" alt="إجمالي الفعاليات" />
+          </div>
+
+          <div>
+            <p>إجمالي الفعاليات</p>
+            <h2>86</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="review-stat-card">
+          <div class="review-stat-icon">
+            <img src="./images/Background%20(16).png" alt="مرفوضة" />
+          </div>
+
+          <div>
+            <p>مرفوضة</p>
+            <h2>12</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="review-stat-card">
+          <div class="review-stat-icon">
+            <img src="./images/Background%20(15).png" alt="مقبولة" />
+          </div>
+
+          <div>
+            <p>مقبولة</p>
+            <h2>56</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="review-stat-card">
+          <div class="review-stat-icon">
+            <img src="./images/Background%20(14).png" alt="قيد المراجعة" />
+          </div>
+
+          <div>
+            <p>قيد المراجعة</p>
+            <h2>18</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Filters -->
+      <section class="review-filter-box">
+
+        <div class="review-search">
+          <span>⌕</span>
+          <input type="text" placeholder="ابحث عن فعالية..." />
+        </div>
+
+        <input class="review-date" type="text" placeholder="yyyy/mm/dd" />
+
+        <select>
+          <option>حالة المراجعة</option>
+          <option>قيد المراجعة</option>
+          <option>مقبولة</option>
+          <option>مرفوضة</option>
+        </select>
+
+        <select>
+          <option>كل الأماكن</option>
+          <option>غزة</option>
+          <option>خان يونس</option>
+          <option>رفح</option>
+        </select>
+
+        <select>
+          <option>كل الفئات</option>
+          <option>رياضية</option>
+          <option>فنية</option>
+          <option>تعليمية</option>
+          <option>ترفيهية</option>
+          <option>دعم نفسي</option>
+        </select>
+
+      </section>
+
+      <!-- Advanced Filter -->
+      <section class="advanced-filter-row">
+        <button>تصفية متقدمة ⌕</button>
+      </section>
+
+      <!-- Tabs -->
+      <section class="review-tabs">
+        <button class="active">الكل (18)</button>
+        <button>قيد المراجعة (18)</button>
+        <button>مقبولة (56)</button>
+        <button>مرفوضة (12)</button>
+      </section>
+
+      <!-- Table -->
+      <section class="review-table">
+
+        <div class="review-table-head">
+          <span>الفعالية</span>
+          <span>المنظم</span>
+          <span>التاريخ والمكان</span>
+          <span>الفئة</span>
+          <span>تاريخ الإضافة</span>
+          <span>حالة المراجعة</span>
+          <span>الإجراءات</span>
+        </div>
+
+        <!-- Row 1 -->
+        <article class="review-row">
+
+          <a href="./review-events.html" class="review-event-main">
+            <img src="./images/Event.png" alt="بطولة كرة قدم" />
+            <strong>بطولة كرة قدم للأطفال</strong>
+          </a>
+
+          <div class="organizer-cell">
+            <img src="./images/Organizer%20(1).png" alt="محمد أبو ليلة" />
+            <div>
+              <strong>محمد أبو ليلة</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <div class="review-date-place">
+            <span>2024/06/15</span>
+            <small>غزة - الملعب الرياضي</small>
+          </div>
+
+          <span class="category-badge green">رياضية</span>
+
+          <div class="added-date">
+            <span>2024/05/20</span>
+            <small>10:30 ص</small>
+          </div>
+
+          <span class="review-status waiting">قيد المراجعة</span>
+
+          <div class="review-actions">
+            <a href="./review-events.html" class="accept-btn">قبول</a>
+            <a href="./review-events.html" class="reject-btn">رفض</a>
+            <button>⋮</button>
+          </div>
+
+        </article>
+
+        <!-- Row 2 -->
+        <article class="review-row">
+
+          <a href="./review-events.html" class="review-event-main">
+            <img src="./images/Event%20(1).png" alt="ورشة الرسم" />
+            <strong>ورشة الرسم والتلوين</strong>
+          </a>
+
+          <div class="organizer-cell">
+            <img src="./images/Container.png" alt="هبة شعيب" />
+            <div>
+              <strong>هبة شعيب</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <div class="review-date-place">
+            <span>2024/06/20</span>
+            <small>خان يونس - غزة</small>
+          </div>
+
+          <span class="category-badge purple">فنية</span>
+
+          <div class="added-date">
+            <span>2024/05/20</span>
+            <small>10:30 ص</small>
+          </div>
+
+          <span class="review-status waiting">قيد المراجعة</span>
+
+          <div class="review-actions">
+            <a href="./review-events.html" class="accept-btn">قبول</a>
+            <a href="./review-events.html" class="reject-btn">رفض</a>
+            <button>⋮</button>
+          </div>
+
+        </article>
+
+        <!-- Row 3 -->
+        <article class="review-row">
+
+          <a href="./review-events.html" class="review-event-main">
+            <img src="./images/Event%20(2).png" alt="دورة مهارات التفوق" />
+            <strong>دورة مهارات التفوق الدراسي</strong>
+          </a>
+
+          <div class="organizer-cell">
+            <img src="./images/Organizer%20(2).png" alt="سامي الخطيب" />
+            <div>
+              <strong>سامي الخطيب</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <div class="review-date-place">
+            <span>2024/06/25</span>
+            <small>غزة - جامعة الأزهر</small>
+          </div>
+
+          <span class="category-badge blue">تعليمية</span>
+
+          <div class="added-date">
+            <span>2024/05/20</span>
+            <small>10:30 ص</small>
+          </div>
+
+          <span class="review-status waiting">قيد المراجعة</span>
+
+          <div class="review-actions">
+            <a href="./review-events.html" class="accept-btn">قبول</a>
+            <a href="./review-events.html" class="reject-btn">رفض</a>
+            <button>⋮</button>
+          </div>
+
+        </article>
+
+        <!-- Row 4 -->
+        <article class="review-row">
+
+          <a href="./review-events.html" class="review-event-main">
+            <img src="./images/Event%20(3).png" alt="يوم ترفيهي للأطفال" />
+            <strong>يوم ترفيهي للأطفال</strong>
+          </a>
+
+          <div class="organizer-cell">
+            <img src="./images/Organizer%20(3).png" alt="نور الحلو" />
+            <div>
+              <strong>نور الحلو</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <div class="review-date-place">
+            <span>2024/07/01</span>
+            <small>رفح - مدينة الألعاب</small>
+          </div>
+
+          <span class="category-badge orange">ترفيهية</span>
+
+          <div class="added-date">
+            <span>2024/05/20</span>
+            <small>10:30 ص</small>
+          </div>
+
+          <span class="review-status waiting">قيد المراجعة</span>
+
+          <div class="review-actions">
+            <a href="./review-events.html" class="accept-btn">قبول</a>
+            <a href="./review-events.html" class="reject-btn">رفض</a>
+            <button>⋮</button>
+          </div>
+
+        </article>
+
+        <!-- Row 5 -->
+        <article class="review-row">
+
+          <a href="./review-events.html" class="review-event-main">
+            <img src="./images/Event%20(4).png" alt="جلسة دعم نفسي للأطفال" />
+            <strong>جلسة دعم نفسي للأطفال</strong>
+          </a>
+
+          <div class="organizer-cell">
+            <img src="./images/Organizer%20(4).png" alt="أمل أبو عودة" />
+            <div>
+              <strong>أمل أبو عودة</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <div class="review-date-place">
+            <span>2024/07/05</span>
+            <small>غزة - مركز الإرشاد</small>
+          </div>
+
+          <span class="category-badge pink">دعم نفسي</span>
+
+          <div class="added-date">
+            <span>2024/05/20</span>
+            <small>10:30 ص</small>
+          </div>
+
+          <span class="review-status waiting">قيد المراجعة</span>
+
+          <div class="review-actions">
+            <a href="./review-events.html" class="accept-btn">قبول</a>
+            <a href="./review-events.html" class="reject-btn">رفض</a>
+            <button>⋮</button>
+          </div>
+
+        </article>
+
+      </section>
+
+      <!-- Pagination -->
+      <section class="events-pagination">
+        <button>السابق</button>
+        <button class="active">1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>التالي</button>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

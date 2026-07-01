@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>إدارة المستخدمين - فرحة</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar admin-sidebar">
+
+      <div class="logo">
+        <img src="./images/logo.png" alt="فرحة" />
+      </div>
+
+      <nav class="menu">
+
+        <a href="./admin-dashboard.html" class="menu-link">
+          <span>▦</span>
+          لوحة التحكم
+        </a>
+
+        <a href="./review-events.html" class="menu-link">
+          <span>▣</span>
+          الفعاليات
+        </a>
+
+        <a href="./users.html" class="menu-link active">
+          <span>👥</span>
+          المستخدمين
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▦</span>
+          التصنيفات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▤</span>
+          التسجيلات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▥</span>
+          التقارير
+        </a>
+
+        <a href="./notifications.html" class="menu-link">
+          <span>🔔</span>
+          الإشعارات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>?</span>
+          الأسئلة الشائعة
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>⚙</span>
+          الإعدادات
+        </a>
+
+      </nav>
+
+      <button class="logout">تسجيل خروج</button>
+
+    </aside>
+
+    <!-- Content -->
+    <main class="content users-content">
+
+      <!-- Topbar -->
+      <header class="topbar">
+
+        <div class="user-area">
+          <img src="./images/Container.png" alt="أ. سارة محمد" />
+
+          <div class="user-text">
+            <strong>أ. سارة محمد</strong>
+            <small>مدير النظام</small>
+          </div>
+
+          <span class="arrow">⌄</span>
+
+          <button class="top-icon">🌙</button>
+          <button class="top-icon">✉</button>
+          <a href="./notifications.html" class="top-icon notification">🔔</a>
+        </div>
+
+        <div class="breadcrumb">
+          لوحة التحكم <span>›</span> المستخدمين <span>›</span> إدارة المستخدمين
+        </div>
+
+      </header>
+
+      <!-- Header -->
+      <section class="users-head">
+
+        <a href="#" class="primary-action">
+          + إضافة مستخدم
+        </a>
+
+        <div class="users-title-wrap">
+          <div class="title-image-box">
+            <img src="./images/Background%20(22).png" alt="إدارة المستخدمين" />
+          </div>
+
+          <div>
+            <h1>إدارة المستخدمين</h1>
+            <p>عرض وإدارة جميع المستخدمين في المنصة</p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Stats -->
+      <section class="users-stats">
+
+        <article class="users-stat-card">
+          <div class="users-stat-icon">
+            <img src="./images/Background%20(18).png" alt="إجمالي المستخدمين" />
+          </div>
+
+          <div>
+            <p>إجمالي المستخدمين</p>
+            <h2>1,248</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="users-stat-card">
+          <div class="users-stat-icon">
+            <img src="./images/Background%20(19).png" alt="أولياء الأمور" />
+          </div>
+
+          <div>
+            <p>أولياء الأمور</p>
+            <h2>876</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="users-stat-card">
+          <div class="users-stat-icon">
+            <img src="./images/Background%20(20).png" alt="المنظمون" />
+          </div>
+
+          <div>
+            <p>المنظمون</p>
+            <h2>245</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="users-stat-card">
+          <div class="users-stat-icon">
+            <img src="./images/Background%20(21).png" alt="مدراء النظام" />
+          </div>
+
+          <div>
+            <p>مدراء النظام</p>
+            <h2>12</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Filters -->
+      <section class="users-filter-box">
+
+        <div class="users-search">
+          <span>⌕</span>
+          <input type="text" placeholder="ابحث عن اسم أو بريد إلكتروني أو رقم جوال..." />
+        </div>
+
+        <select>
+          <option>كل الحالات</option>
+          <option>نشط</option>
+          <option>معلق</option>
+          <option>موقوف</option>
+        </select>
+
+        <select>
+          <option>كل الأدوار</option>
+          <option>ولي أمر</option>
+          <option>منظم</option>
+          <option>مدير</option>
+        </select>
+
+        <button class="filter-icon-btn">⌯</button>
+
+      </section>
+
+      <!-- Table -->
+      <section class="users-table">
+
+        <div class="users-table-head">
+          <span>المستخدم</span>
+          <span>الدور</span>
+          <span>البريد الإلكتروني</span>
+          <span>رقم الجوال</span>
+          <span>الحالة</span>
+          <span>تاريخ التسجيل</span>
+          <span>الإجراءات</span>
+        </div>
+
+        <!-- Row 1 -->
+        <article class="user-row">
+
+          <div class="user-main">
+            <img src="./images/User%20(1).png" alt="أحمد محمود" />
+            <div>
+              <strong>أحمد محمود</strong>
+              <small>ولي أمر</small>
+            </div>
+          </div>
+
+          <span class="role-badge parent">ولي أمر</span>
+
+          <span class="user-email">ahmed.m@gmail.com</span>
+
+          <span class="user-phone">0598765432</span>
+
+          <span class="user-status active">نشط</span>
+
+          <div class="user-date">
+            <span>2024/05/20</span>
+            <small>10:30 ص</small>
+          </div>
+
+          <button class="user-menu">⋮</button>
+
+        </article>
+
+        <!-- Row 2 -->
+        <article class="user-row">
+
+          <div class="user-main">
+            <img src="./images/User%20(2).png" alt="منى سعيد" />
+            <div>
+              <strong>منى سعيد</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <span class="role-badge organizer">منظم</span>
+
+          <span class="user-email">mona.s@email.com</span>
+
+          <span class="user-phone">0598123456</span>
+
+          <span class="user-status active">نشط</span>
+
+          <div class="user-date">
+            <span>2024/05/18</span>
+            <small>09:15 ص</small>
+          </div>
+
+          <button class="user-menu">⋮</button>
+
+        </article>
+
+        <!-- Row 3 -->
+        <article class="user-row">
+
+          <div class="user-main">
+            <img src="./images/User%20(3).png" alt="علي الخطيب" />
+            <div>
+              <strong>علي الخطيب</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <span class="role-badge organizer">منظم</span>
+
+          <span class="user-email">ali.khatib@gmail.com</span>
+
+          <span class="user-phone">0599234567</span>
+
+          <span class="user-status suspended">معلق</span>
+
+          <div class="user-date">
+            <span>2024/05/17</span>
+            <small>04:45 م</small>
+          </div>
+
+          <button class="user-menu">⋮</button>
+
+        </article>
+
+        <!-- Row 4 -->
+        <article class="user-row">
+
+          <div class="user-main">
+            <img src="./images/User%20(4).png" alt="فاطمة يوسف" />
+            <div>
+              <strong>فاطمة يوسف</strong>
+              <small>ولي أمر</small>
+            </div>
+          </div>
+
+          <span class="role-badge parent">ولي أمر</span>
+
+          <span class="user-email">fatma.y@email.com</span>
+
+          <span class="user-phone">0597112233</span>
+
+          <span class="user-status active">نشط</span>
+
+          <div class="user-date">
+            <span>2024/05/15</span>
+            <small>02:20 م</small>
+          </div>
+
+          <button class="user-menu">⋮</button>
+
+        </article>
+
+        <!-- Row 5 -->
+        <article class="user-row">
+
+          <div class="user-main">
+            <img src="./images/User%20(5).png" alt="سامي سالم" />
+            <div>
+              <strong>سامي سالم</strong>
+              <small>منظم فعاليات</small>
+            </div>
+          </div>
+
+          <span class="role-badge organizer">منظم</span>
+
+          <span class="user-email">sami.salem@gmail.com</span>
+
+          <span class="user-phone">0596557788</span>
+
+          <span class="user-status stopped">موقوف</span>
+
+          <div class="user-date">
+            <span>2024/05/10</span>
+            <small>11:00 ص</small>
+          </div>
+
+          <button class="user-menu">⋮</button>
+
+        </article>
+
+        <!-- Row 6 -->
+        <article class="user-row">
+
+          <div class="user-main">
+            <img src="./images/User%20(6).png" alt="نورا أبو الخير" />
+            <div>
+              <strong>نورا أبو الخير</strong>
+              <small>مدير نظام</small>
+            </div>
+          </div>
+
+          <span class="role-badge admin">مدير</span>
+
+          <span class="user-email">admin@farha.ps</span>
+
+          <span class="user-phone">0599001122</span>
+
+          <span class="user-status active">نشط</span>
+
+          <div class="user-date">
+            <span>2024/05/08</span>
+            <small>08:30 ص</small>
+          </div>
+
+          <button class="user-menu">⋮</button>
+
+        </article>
+
+      </section>
+
+      <!-- Pagination -->
+      <section class="users-pagination">
+
+        <div class="show-count">
+          عرض
+          <select>
+            <option>10</option>
+            <option>25</option>
+            <option>50</option>
+          </select>
+        </div>
+
+        <p>1 - 10 من 1,248 مستخدم</p>
+
+        <div class="pagination">
+          <button>‹</button>
+          <button class="active">1</button>
+          <button>2</button>
+          <button>3</button>
+          <button>125</button>
+          <button>›</button>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

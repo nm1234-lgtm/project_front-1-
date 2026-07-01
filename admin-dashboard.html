@@ -1,0 +1,424 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>لوحة التحكم - فرحة</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar admin-sidebar">
+
+      <div class="logo">
+        <img src="./images/logo.png" alt="فرحة" />
+      </div>
+
+      <nav class="menu">
+
+        <a href="./admin-dashboard.html" class="menu-link active">
+          <span>▦</span>
+          لوحة التحكم
+        </a>
+
+        <a href="./review-events.html" class="menu-link">
+          <span>▣</span>
+          الفعاليات
+        </a>
+
+        <a href="./users.html" class="menu-link">
+          <span>👥</span>
+          المستخدمين
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▦</span>
+          التصنيفات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▤</span>
+          التسجيلات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▥</span>
+          التقارير
+        </a>
+
+        <a href="./notifications.html" class="menu-link">
+          <span>🔔</span>
+          الإشعارات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>?</span>
+          الأسئلة الشائعة
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>⚙</span>
+          الإعدادات
+        </a>
+
+      </nav>
+
+      <button class="logout">تسجيل خروج</button>
+
+    </aside>
+
+    <!-- Content -->
+    <main class="content admin-content">
+
+      <!-- Topbar -->
+      <header class="topbar">
+
+        <div class="user-area">
+          <img src="./images/Profile%20(1).png" alt="أ. سارة محمد" />
+
+          <div class="user-text">
+            <strong>أ. سارة محمد 👋</strong>
+            <small>مدير النظام</small>
+          </div>
+
+          <span class="arrow">⌄</span>
+
+          <button class="top-icon">🌙</button>
+          <button class="top-icon">✉</button>
+          <a href="./notifications.html" class="top-icon notification">🔔</a>
+        </div>
+
+        <div class="breadcrumb">
+          لوحة التحكم <span>›</span> الرئيسية
+        </div>
+
+      </header>
+
+      <!-- Date -->
+      <section class="admin-date-row">
+        <button class="date-filter">20 مايو 2024 📅</button>
+      </section>
+
+      <!-- Stats -->
+      <section class="admin-stats">
+
+        <article class="admin-stat-card">
+          <div class="admin-stat-icon-img">
+            <img src="./images/u.png" alt="إجمالي المستخدمين" />
+          </div>
+
+          <div>
+            <p>إجمالي المستخدمين</p>
+            <h2>1,248</h2>
+            <small class="up">من الأسبوع الماضي +12%</small>
+          </div>
+        </article>
+
+        <article class="admin-stat-card">
+          <div class="admin-stat-icon-img">
+            <img src="./images/g.png" alt="إجمالي الفعاليات" />
+          </div>
+
+          <div>
+            <p>إجمالي الفعاليات</p>
+            <h2>342</h2>
+            <small class="up">من الأسبوع الماضي +8%</small>
+          </div>
+        </article>
+
+        <article class="admin-stat-card">
+          <div class="admin-stat-icon-img">
+            <img src="./images/clock.png" alt="الفعاليات قيد المراجعة" />
+          </div>
+
+          <div>
+            <p>الفعاليات قيد المراجعة</p>
+            <h2>18</h2>
+            <small class="down">تحت المراجعة</small>
+          </div>
+        </article>
+
+        <article class="admin-stat-card">
+          <div class="admin-stat-icon-img">
+            <img src="./images/check.png" alt="الفعاليات المنشورة" />
+          </div>
+
+          <div>
+            <p>الفعاليات المنشورة</p>
+            <h2>278</h2>
+            <small class="up">من الأسبوع الماضي +19%</small>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Charts -->
+      <section class="admin-charts-grid">
+
+  <!-- Category Chart -->
+  <article class="admin-card chart-card category-card">
+
+    <h3>الفعاليات حسب الفئة</h3>
+
+    <div class="category-chart-wrap">
+
+      <div class="donut-chart">
+        <div class="donut-inner">
+          <strong>342</strong>
+          <span>فعالية</span>
+        </div>
+      </div>
+
+      <ul class="chart-legend">
+        <li>
+          <span class="legend-name">
+            <i class="dot blue"></i>
+            رياضية
+          </span>
+          <strong>98 (28.7%)</strong>
+        </li>
+
+        <li>
+          <span class="legend-name">
+            <i class="dot green"></i>
+            تعليمية
+          </span>
+          <strong>76 (22.3%)</strong>
+        </li>
+
+        <li>
+          <span class="legend-name">
+            <i class="dot purple"></i>
+            فنية
+          </span>
+          <strong>64 (18.7%)</strong>
+        </li>
+
+        <li>
+          <span class="legend-name">
+            <i class="dot orange"></i>
+            ترفيهية
+          </span>
+          <strong>58 (17.0%)</strong>
+        </li>
+
+        <li>
+          <span class="legend-name">
+            <i class="dot pink"></i>
+            دعم نفسي
+          </span>
+          <strong>46 (13.4%)</strong>
+        </li>
+      </ul>
+
+    </div>
+
+  </article>
+
+  <!-- Line Chart -->
+  <article class="admin-card chart-card line-card">
+
+    <div class="card-title-row">
+      <h3>التسجيلات في الفعاليات</h3>
+      <button class="small-select">آخر 7 أيام ⌄</button>
+    </div>
+
+    <div class="line-chart-box">
+
+      <svg viewBox="0 0 620 260" preserveAspectRatio="none">
+
+        <!-- Grid -->
+        <path class="chart-grid-line" d="M20 205 H600" />
+        <path class="chart-grid-line" d="M20 155 H600" />
+        <path class="chart-grid-line" d="M20 105 H600" />
+
+        <!-- Main smooth line -->
+        <path
+          class="chart-line"
+          d="M30 205 
+             C90 170, 145 145, 205 125 
+             C260 105, 300 72, 365 75 
+             C430 78, 470 120, 525 150 
+             C560 168, 585 170, 605 160"
+        />
+
+        <!-- Vertical marker -->
+        <line class="chart-marker" x1="365" y1="75" x2="365" y2="220" />
+
+        <!-- Point -->
+        <circle class="chart-point" cx="365" cy="75" r="6" />
+
+        <!-- Tooltip -->
+        <g class="chart-tooltip">
+          <rect x="338" y="30" width="58" height="34" rx="8"></rect>
+          <text x="367" y="44" text-anchor="middle">17 مايو</text>
+          <text x="367" y="57" text-anchor="middle">125 تسجيل</text>
+        </g>
+
+      </svg>
+
+      <div class="chart-days">
+        <span>20 مايو</span>
+        <span>19 مايو</span>
+        <span>18 مايو</span>
+        <span>17 مايو</span>
+        <span>16 مايو</span>
+        <span>15 مايو</span>
+        <span>14 مايو</span>
+      </div>
+
+    </div>
+
+  </article>
+
+</section>
+
+      <!-- Bottom Cards -->
+      <section class="admin-bottom-grid">
+
+        <!-- Latest Events -->
+        <article class="admin-card latest-events-card">
+
+          <div class="card-title-row">
+            <h3>أحدث الفعاليات المضافة</h3>
+            <a href="./review-events.html">عرض جميع الفعاليات</a>
+          </div>
+
+          <div class="admin-event-list">
+
+            <a href="./review-events.html" class="admin-event-mini">
+              <img src="./images/1.png" alt="بطولة كرة قدم" />
+
+              <div>
+                <strong>بطولة كرة قدم للأطفال</strong>
+                <small class="type-green">رياضية</small>
+              </div>
+
+              <span class="mini-location">غزة</span>
+              <span class="mini-date">20 مايو 2024</span>
+              <span class="row-status review">قيد المراجعة</span>
+            </a>
+
+            <a href="./review-events.html" class="admin-event-mini">
+              <img src="./images/2.png" alt="ورشة الرسم" />
+
+              <div>
+                <strong>ورشة الرسم والتلوين</strong>
+                <small class="type-purple">فنية</small>
+              </div>
+
+              <span class="mini-location">خان يونس</span>
+              <span class="mini-date">19 مايو 2024</span>
+              <span class="row-status published">منشورة</span>
+            </a>
+
+            <a href="./review-events.html" class="admin-event-mini">
+              <img src="./images/3.png" alt="دورة مهارات" />
+
+              <div>
+                <strong>دورة مهارات التفوق الدراسي</strong>
+                <small class="type-blue">تعليمية</small>
+              </div>
+
+              <span class="mini-location">رفح</span>
+              <span class="mini-date">19 مايو 2024</span>
+              <span class="row-status review">قيد المراجعة</span>
+            </a>
+
+            <a href="./review-events.html" class="admin-event-mini">
+              <img src="./images/4.png" alt="يوم رياضي" />
+
+              <div>
+                <strong>يوم رياضي للأطفال</strong>
+                <small class="type-orange">ترفيهي</small>
+              </div>
+
+              <span class="mini-location">غزة</span>
+              <span class="mini-date">18 مايو 2024</span>
+              <span class="row-status published">منشورة</span>
+            </a>
+
+          </div>
+
+          <a href="./review-events.html" class="show-more-link">
+            عرض جميع الفعاليات ←
+          </a>
+
+        </article>
+
+        <!-- Latest Registrations -->
+        <article class="admin-card latest-registrations-card">
+
+          <div class="card-title-row">
+            <h3>آخر التسجيلات</h3>
+            <a href="./users.html">عرض جميع التسجيلات</a>
+          </div>
+
+          <div class="registration-list">
+
+            <a href="./users.html" class="registration-row">
+              <img src="./images/5.png" alt="سارة أحمد" />
+
+              <div>
+                <strong>سارة أحمد</strong>
+                <small>بطولة كرة قدم للأطفال</small>
+              </div>
+
+              <span>منذ 10 دقائق</span>
+            </a>
+
+            <a href="./users.html" class="registration-row">
+              <img src="./images/6.png" alt="محمد أبو شعبان" />
+
+              <div>
+                <strong>محمد أبو شعبان</strong>
+                <small>ورشة الرسم للأطفال</small>
+              </div>
+
+              <span>منذ 25 دقيقة</span>
+            </a>
+
+            <a href="./users.html" class="registration-row">
+              <img src="./images/7.png" alt="أسماء الخولي" />
+
+              <div>
+                <strong>أسماء الكحلوت</strong>
+                <small>ورشة التلوين والترفيه</small>
+              </div>
+
+              <span>منذ 40 دقيقة</span>
+            </a>
+
+            <a href="./users.html" class="registration-row">
+              <img src="./images/8.png" alt="أحمد المصري" />
+
+              <div>
+                <strong>أحمد المصري</strong>
+                <small>يوم رياضي للأطفال</small>
+              </div>
+
+              <span>منذ ساعة</span>
+            </a>
+
+          </div>
+
+          <a href="./users.html" class="show-more-link">
+            عرض جميع التسجيلات ←
+          </a>
+
+        </article>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

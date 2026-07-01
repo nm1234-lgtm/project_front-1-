@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>إضافة فعالية جديدة - فرحة</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar organizer-sidebar">
+
+      <div class="organizer-profile">
+        <div class="organizer-avatar">أم</div>
+        <h3>أحمد محمود</h3>
+        <p>منظم فعاليات</p>
+      </div>
+
+      <nav class="menu">
+
+        <a href="./organizer-dashboard.html" class="menu-link">
+          <span>⌂</span>
+          لوحة التحكم
+        </a>
+
+        <a href="./organizer-events.html" class="menu-link">
+          <span>▣</span>
+          فعالياتي
+        </a>
+
+        <a href="./add-event.html" class="menu-link active">
+          <span>⊕</span>
+          إضافة فعالية
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▥</span>
+          التقارير
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>✉</span>
+          الرسائل
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>⚙</span>
+          الإعدادات
+        </a>
+
+      </nav>
+
+      <button class="logout">تسجيل خروج</button>
+
+    </aside>
+
+    <!-- Content -->
+    <main class="content add-event-content">
+
+      <!-- Topbar -->
+      <header class="topbar">
+
+        <div class="user-area">
+          <strong class="simple-welcome">مرحباً أحمد محمود 👋</strong>
+
+          <button class="top-icon">✉</button>
+          <a href="./notifications.html" class="top-icon notification">🔔</a>
+        </div>
+
+        <div class="breadcrumb">
+          الرئيسية <span>›</span> فعالياتي <span>›</span> إضافة فعالية
+        </div>
+
+      </header>
+
+      <!-- Page Header -->
+      <section class="add-event-head">
+
+        <div class="add-title-wrap">
+          <div class="title-image-box">
+  <img src="./images/add event.png" alt="إضافة فعالية" />
+</div>
+
+          <div>
+            <h1>إضافة فعالية جديدة</h1>
+            <p>قم بتعبئة البيانات التالية لإرسال الفعالية للمراجعة قبل نشرها.</p>
+          </div>
+        </div>
+
+        <a href="./organizer-events.html" class="back-btn">
+          الرجوع إلى فعالياتي
+        </a>
+
+      </section>
+
+      <!-- Page Layout -->
+      <section class="add-event-layout">
+
+        <!-- Help Card -->
+        <aside class="event-help-panel">
+
+          <h3>نصائح لإضافة فعالية ناجحة</h3>
+
+          <div class="help-item">
+            <span>1</span>
+            <p>اكتب عنوان واضح ومختصر يوضح فكرة الفعالية.</p>
+          </div>
+
+          <div class="help-item">
+            <span>2</span>
+            <p>أضف وصفًا بسيطًا يشرح النشاط وما سيستفيد منه الأطفال.</p>
+          </div>
+
+          <div class="help-item">
+            <span>3</span>
+            <p>تأكد من صحة التاريخ والوقت والمكان قبل الإرسال.</p>
+          </div>
+
+          <div class="help-item">
+            <span>4</span>
+            <p>اختر صورة مناسبة وواضحة تعبر عن الفعالية.</p>
+          </div>
+
+        </aside>
+
+        <!-- Form -->
+        <form class="event-form">
+
+          <!-- Basic Info -->
+          <section class="form-card">
+
+            <div class="form-section-title">
+              <span>ⓘ</span>
+              <h2>معلومات الفعالية الأساسية</h2>
+            </div>
+
+            <div class="form-group">
+              <label>اسم الفعالية *</label>
+              <input type="text" placeholder="مثال: بطولة كرة قدم للأطفال" />
+            </div>
+
+            <div class="form-grid two">
+              <div class="form-group">
+                <label>الفئة *</label>
+                <select>
+                  <option>اختر الفئة</option>
+                  <option>رياضية</option>
+                  <option>فنية</option>
+                  <option>ترفيهية</option>
+                  <option>تعليمية</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>نوع الفعالية *</label>
+                <select>
+                  <option>اختر نوع الفعالية</option>
+                  <option>حضورية</option>
+                  <option>أونلاين</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>وصف الفعالية *</label>
+              <textarea placeholder="اكتب وصفًا واضحًا للفعالية وما سيتم تقديمه للأطفال..."></textarea>
+            </div>
+
+          </section>
+
+          <!-- Date and Place -->
+          <section class="form-card">
+
+            <div class="form-section-title">
+              <span>📍</span>
+              <h2>التاريخ والوقت والمكان</h2>
+            </div>
+
+            <div class="form-grid three">
+              <div class="form-group">
+                <label>تاريخ الفعالية *</label>
+                <input type="date" />
+              </div>
+
+              <div class="form-group">
+                <label>وقت البداية *</label>
+                <input type="time" />
+              </div>
+
+              <div class="form-group">
+                <label>وقت النهاية *</label>
+                <input type="time" />
+              </div>
+            </div>
+
+            <div class="form-grid two">
+              <div class="form-group">
+                <label>المكان *</label>
+                <input type="text" placeholder="مثال: ملعب المدرسة" />
+              </div>
+
+              <div class="form-group">
+                <label>العنوان التفصيلي</label>
+                <input type="text" placeholder="غزة - الرمال - شارع..." />
+              </div>
+            </div>
+
+          </section>
+
+          <!-- Audience -->
+          <section class="form-card">
+
+            <div class="form-section-title">
+              <span>👥</span>
+              <h2>الفئة المستهدفة والمشاركة</h2>
+            </div>
+
+            <div class="form-grid three">
+              <div class="form-group">
+                <label>العمر المناسب *</label>
+                <select>
+                  <option>اختر العمر</option>
+                  <option>5 - 8 سنوات</option>
+                  <option>8 - 12 سنة</option>
+                  <option>12 - 15 سنة</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>عدد المشاركين *</label>
+                <input type="number" placeholder="50" />
+              </div>
+
+              <div class="form-group">
+                <label>رسوم المشاركة</label>
+                <input type="text" placeholder="مجانية أو قيمة الرسوم" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>المتطلبات أو الملاحظات</label>
+              <textarea placeholder="اكتب أي متطلبات خاصة أو ملاحظات للمشاركين..."></textarea>
+            </div>
+
+          </section>
+
+          <!-- Image -->
+          <section class="form-card">
+
+            <div class="form-section-title">
+              <span>▧</span>
+              <h2>صورة الفعالية</h2>
+            </div>
+
+            <div class="upload-area">
+
+              <div class="image-preview-box">
+                <span>▧</span>
+                <p>معاينة الصورة</p>
+              </div>
+
+              <div class="upload-box">
+                <span>☁</span>
+                <strong>اسحب الصورة هنا أو اختر من جهازك</strong>
+                <p>PNG, JPG بحد أقصى 5MB</p>
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- Actions -->
+          <section class="form-actions">
+
+            <a href="./organizer-events.html" class="draft-btn">
+              حفظ كمسودة
+            </a>
+
+            <a href="./organizer-events.html" class="submit-event-btn">
+              إضافة الفعالية
+            </a>
+
+          </section>
+
+        </form>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>فعالياتي - فرحة</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+      <div class="logo">
+        <img src="./images/logo.png" alt="فرحة" />
+      </div>
+
+      <nav class="menu">
+
+<a href="./organizer-dashboard.html" class="menu-link">
+  <span>⌂</span>
+  لوحة التحكم
+</a>
+
+        <a href="./organizer-events.html" class="menu-link">
+          <span>▣</span>
+          الفعاليات
+        </a>
+
+        <a href="./my-events.html" class="menu-link active">
+          <span>☑</span>
+          فعالياتي
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>♟</span>
+          ملفي الشخصي
+        </a>
+
+        <a href="./notifications.html" class="menu-link">
+          <span>🔔</span>
+          الإشعارات
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>✉</span>
+          تواصل معنا
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>?</span>
+          الأسئلة الشائعة
+        </a>
+
+      </nav>
+
+      <button class="logout">تسجيل خروج</button>
+
+    </aside>
+
+    <!-- Content -->
+    <main class="content">
+
+      <!-- Topbar -->
+      <header class="topbar">
+
+        <div class="user-area">
+          <img src="./images/avatar.jpeg" alt="سارة أحمد" />
+
+          <div class="user-text">
+            <strong>مرحباً، سارة أحمد</strong>
+            <small>ولي أمر</small>
+          </div>
+
+          <span class="arrow">⌄</span>
+
+          <button class="top-icon">✉</button>
+          <button class="top-icon notification">🔔</button>
+        </div>
+
+        <div class="breadcrumb">
+          الرئيسية <span>›</span> حسابي <span>›</span> فعالياتي
+        </div>
+
+      </header>
+
+      <!-- Notice -->
+      <section class="notice">
+        <span>ⓘ</span>
+        يمكنك إلغاء التسجيل في الفعالية قبل موعدها بـ 24 ساعة على الأقل.
+      </section>
+
+      <!-- Page Title -->
+      <section class="page-title">
+        <div class="title-icon">▣</div>
+
+        <div>
+          <h1>الفعاليات المسجل بها</h1>
+          <p>جميع الفعاليات التي قمت بالتسجيل بها</p>
+        </div>
+      </section>
+
+      <!-- Events -->
+      <section class="events">
+
+        <!-- Event 1 -->
+        <article class="event-card">
+
+          <div class="side-icon green">⚡</div>
+
+          <div class="event-info">
+            <h3>بطولة كرة قدم للأطفال</h3>
+
+            <ul>
+              <li>📍 ملعب المدرسة - غزة</li>
+              <li>📅 15/06/2024</li>
+              <li>🕘 09:00 صباحاً</li>
+              <li>👥 أحمد سارة (10 سنوات)</li>
+            </ul>
+          </div>
+
+          <img
+            class="event-image"
+            src="./images/football.png"
+            alt="بطولة كرة قدم للأطفال"
+          />
+
+          <div class="status-card success">
+            <strong>✓ مقبول</strong>
+            <small>تم قبول التسجيل في هذه الفعالية</small>
+            <a href="#">عرض التفاصيل ←</a>
+          </div>
+
+        </article>
+
+        <!-- Event 2 -->
+        <article class="event-card">
+
+          <div class="side-icon red">✎</div>
+
+          <div class="event-info">
+            <h3>ورشة الرسم والتلوين</h3>
+
+            <ul>
+              <li>📍 مركز الفنون الثقافي</li>
+              <li>📅 20/06/2024</li>
+              <li>🕘 04:00 مساءً</li>
+              <li>👥 ليان سارة (8 سنوات)</li>
+            </ul>
+          </div>
+
+          <img
+            class="event-image"
+            src="./images/drawing.png"
+            alt="ورشة الرسم والتلوين"
+          />
+
+          <div class="status-card warning">
+            <strong>⟳ قيد المراجعة</strong>
+            <small>يرجى متابعة حالة التسجيل</small>
+            <a href="#">عرض التفاصيل ←</a>
+          </div>
+
+        </article>
+
+        <!-- Event 3 -->
+        <article class="event-card">
+
+          <div class="side-icon blue">▥</div>
+
+          <div class="event-info">
+            <h3>رحلة ترفيهية للأطفال</h3>
+
+            <ul>
+              <li>📍 مدينة الألعاب</li>
+              <li>📅 10/05/2024</li>
+              <li>🕘 02:00 مساءً</li>
+              <li>👥 أحمد سارة (10 سنوات)</li>
+            </ul>
+          </div>
+
+          <img
+            class="event-image"
+            src="./images/trip.png"
+            alt="رحلة ترفيهية للأطفال"
+          />
+
+          <div class="status-card completed">
+            <strong>✓ مكتمل</strong>
+            <small>تم حضور الفعالية بنجاح</small>
+            <a href="#">عرض التفاصيل ←</a>
+          </div>
+
+        </article>
+
+      </section>
+
+      <!-- Bottom -->
+      <section class="bottom-box">
+
+        <div class="bottom-text">
+          <div class="bottom-icon">⌘</div>
+
+          <div>
+            <strong>لم تجد فعالية قمت بالتسجيل بها؟</strong>
+            <p>قد لا يكون تسجيلك مكتملًا أو تم إلغاؤه.</p>
+          </div>
+        </div>
+
+        <a href="./organizer-events.html" class="browse-btn">
+          استعراض الفعاليات
+        </a>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

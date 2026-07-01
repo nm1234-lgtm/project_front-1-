@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>تعديل فعالية - فرحة</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar organizer-sidebar">
+
+      <div class="organizer-profile">
+        <div class="organizer-avatar">أم</div>
+        <h3>أحمد محمود</h3>
+        <p>منظم فعاليات</p>
+      </div>
+
+      <nav class="menu">
+
+        <a href="./organizer-dashboard.html" class="menu-link">
+          <span>⌂</span>
+          لوحة التحكم
+        </a>
+
+        <a href="./organizer-events.html" class="menu-link active">
+          <span>▣</span>
+          فعالياتي
+        </a>
+
+        <a href="./add-event.html" class="menu-link">
+          <span>⊕</span>
+          إضافة فعالية
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▥</span>
+          التقارير
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>✉</span>
+          الرسائل
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>⚙</span>
+          الإعدادات
+        </a>
+
+      </nav>
+
+      <button class="logout">تسجيل خروج</button>
+
+    </aside>
+
+    <!-- Content -->
+    <main class="content edit-event-content">
+
+      <!-- Topbar -->
+      <header class="topbar">
+
+        <div class="user-area">
+          <strong class="simple-welcome">مرحباً أحمد محمود 👋</strong>
+
+          <button class="top-icon">✉</button>
+          <a href="./notifications.html" class="top-icon notification">🔔</a>
+        </div>
+
+        <div class="breadcrumb">
+          الرئيسية <span>›</span> فعالياتي <span>›</span> تعديل فعالية
+        </div>
+
+      </header>
+
+      <!-- Header -->
+      <section class="edit-event-head">
+
+        <div class="edit-title-wrap">
+          <div class="title-icon">✎</div>
+
+          <div>
+            <h1>تعديل فعالية</h1>
+            <p>يمكنك تعديل بيانات الفعالية وإعادة حفظ التغييرات.</p>
+          </div>
+        </div>
+
+        <a href="./organizer-events.html" class="back-btn">
+          الرجوع إلى فعالياتي
+        </a>
+
+      </section>
+
+      <!-- Layout -->
+      <section class="edit-event-layout">
+
+        <!-- Preview / Status -->
+        <aside class="edit-side-panel">
+
+          <div class="preview-card">
+            <img src="./images/Background.png" alt="بطولة كرة قدم للأطفال" />
+
+            <div>
+              <h3>بطولة كرة قدم للأطفال</h3>
+              <span class="row-status published">منشورة</span>
+            </div>
+          </div>
+
+          <div class="edit-info-box">
+            <h4>معلومات سريعة</h4>
+
+            <p>
+              <span>عدد المسجلين</span>
+              <strong>45 / 50</strong>
+            </p>
+
+            <p>
+              <span>تاريخ الإنشاء</span>
+              <strong>20/05/2024</strong>
+            </p>
+
+            <p>
+              <span>حالة المراجعة</span>
+              <strong class="green-text">مقبولة</strong>
+            </p>
+          </div>
+
+          <a href="./organizer-events.html" class="delete-event-btn">
+            حذف الفعالية
+          </a>
+
+        </aside>
+
+        <!-- Form -->
+        <form class="edit-event-form">
+
+          <!-- Basic Info -->
+          <section class="edit-form-card">
+
+            <div class="form-section-title">
+              <span>ⓘ</span>
+              <h2>معلومات الفعالية الأساسية</h2>
+            </div>
+
+            <div class="edit-grid two">
+              <div class="edit-group">
+                <label>اسم الفعالية *</label>
+                <input type="text" value="بطولة كرة قدم للأطفال" />
+              </div>
+
+              <div class="edit-group">
+                <label>الفئة *</label>
+                <select>
+                  <option selected>رياضية</option>
+                  <option>فنية</option>
+                  <option>ترفيهية</option>
+                  <option>تعليمية</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="edit-grid two">
+              <div class="edit-group">
+                <label>نوع الفعالية *</label>
+                <select>
+                  <option selected>حضورية</option>
+                  <option>أونلاين</option>
+                </select>
+              </div>
+
+              <div class="edit-group">
+                <label>العمر المناسب *</label>
+                <select>
+                  <option selected>8 - 12 سنة</option>
+                  <option>5 - 8 سنوات</option>
+                  <option>12 - 15 سنة</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="edit-group">
+              <label>وصف الفعالية *</label>
+              <textarea>فعالية رياضية للأطفال تهدف إلى تعزيز النشاط البدني وروح الفريق من خلال بطولة كرة قدم ممتعة وآمنة.</textarea>
+            </div>
+
+          </section>
+
+          <!-- Date and Place -->
+          <section class="edit-form-card">
+
+            <div class="form-section-title">
+              <span>📍</span>
+              <h2>التاريخ والوقت والمكان</h2>
+            </div>
+
+            <div class="edit-grid three">
+              <div class="edit-group">
+                <label>تاريخ الفعالية *</label>
+                <input type="date" value="2024-06-15" />
+              </div>
+
+              <div class="edit-group">
+                <label>وقت البداية *</label>
+                <input type="time" value="09:00" />
+              </div>
+
+              <div class="edit-group">
+                <label>وقت النهاية *</label>
+                <input type="time" value="11:00" />
+              </div>
+            </div>
+
+            <div class="edit-grid two">
+              <div class="edit-group">
+                <label>المكان *</label>
+                <input type="text" value="ملعب المدرسة" />
+              </div>
+
+              <div class="edit-group">
+                <label>العنوان التفصيلي</label>
+                <input type="text" value="غزة - الرمال - بجانب المدرسة" />
+              </div>
+            </div>
+
+          </section>
+
+          <!-- Participation -->
+          <section class="edit-form-card">
+
+            <div class="form-section-title">
+              <span>👥</span>
+              <h2>الفئة المستهدفة والمشاركة</h2>
+            </div>
+
+            <div class="edit-grid three">
+              <div class="edit-group">
+                <label>عدد المشاركين *</label>
+                <input type="number" value="50" />
+              </div>
+
+              <div class="edit-group">
+                <label>رسوم المشاركة</label>
+                <input type="text" value="مجانية" />
+              </div>
+
+              <div class="edit-group">
+                <label>حالة الفعالية</label>
+                <select>
+                  <option selected>منشورة</option>
+                  <option>قيد المراجعة</option>
+                  <option>منتهية</option>
+                  <option>موقوفة</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="edit-group">
+              <label>المتطلبات أو الملاحظات</label>
+              <textarea>يرجى إحضار ملابس رياضية مناسبة وزجاجة ماء للأطفال المشاركين.</textarea>
+            </div>
+
+          </section>
+
+          <!-- Image -->
+          <section class="edit-form-card">
+
+            <div class="form-section-title">
+              <span>▧</span>
+              <h2>صورة الفعالية</h2>
+            </div>
+
+            <div class="edit-upload-area">
+
+              <div class="current-image">
+                <img src="./images/football.png" alt="صورة الفعالية الحالية" />
+              </div>
+
+              <div class="change-image-box">
+                <span>☁</span>
+                <strong>تغيير صورة الفعالية</strong>
+                <p>اختر صورة جديدة للفعالية PNG أو JPG</p>
+              </div>
+
+            </div>
+
+          </section>
+
+          <!-- Actions -->
+          <section class="edit-actions">
+
+            <a href="./organizer-events.html" class="cancel-edit-btn">
+              إلغاء
+            </a>
+
+            <a href="./organizer-events.html" class="save-edit-btn">
+              حفظ التعديلات
+            </a>
+
+          </section>
+
+        </form>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

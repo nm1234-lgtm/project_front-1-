@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>قائمة فعالياتي - فرحة</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar organizer-sidebar">
+
+      <div class="organizer-profile">
+        <div class="organizer-avatar">أم</div>
+        <h3>أحمد محمود</h3>
+        <p>منظم فعاليات</p>
+      </div>
+
+      <nav class="menu">
+
+        <a href="./organizer-dashboard.html" class="menu-link">
+          <span>⌂</span>
+          لوحة التحكم
+        </a>
+
+        <a href="./organizer-events.html" class="menu-link active">
+          <span>▣</span>
+          فعالياتي
+        </a>
+
+        <a href="./add-event.html" class="menu-link">
+          <span>⊕</span>
+          إضافة فعالية
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>▥</span>
+          التقارير
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>✉</span>
+          الرسائل
+        </a>
+
+        <a href="#" class="menu-link">
+          <span>⚙</span>
+          الإعدادات
+        </a>
+
+      </nav>
+
+      <button class="logout">تسجيل خروج</button>
+
+    </aside>
+
+    <!-- Content -->
+    <main class="content organizer-events-content">
+
+      <!-- Topbar -->
+      <header class="topbar">
+
+        <div class="user-area">
+          <strong class="simple-welcome">مرحباً أحمد محمود 👋</strong>
+
+          <button class="top-icon">✉</button>
+          <a href="./notifications.html" class="top-icon notification">🔔</a>
+        </div>
+
+        <div class="breadcrumb">
+          الرئيسية <span>›</span> فعالياتي
+        </div>
+
+      </header>
+
+      <!-- Page Header -->
+      <section class="events-page-head">
+
+        <div class="events-title-wrap">
+          <div class="title-icon">▣</div>
+
+          <div>
+            <h1>قائمة فعالياتي</h1>
+            <p>عرض وإدارة جميع الفعاليات التي قمت بإنشائها</p>
+          </div>
+        </div>
+
+        <a href="./add-event.html" class="primary-action">
+          + إضافة فعالية جديدة
+        </a>
+
+      </section>
+
+      <!-- Status Cards -->
+      <section class="events-summary-grid">
+
+        <article class="event-summary-card rejected">
+          <div class="summary-icon">
+            <img src="./images/Background%20(4).png" alt="مرفوضة" />
+          </div>
+
+          <div class="summary-content">
+            <p>مرفوضة</p>
+            <h2>1</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="event-summary-card pending">
+          <div class="summary-icon">
+            <img src="./images/Background%20(5).png" alt="قيد المراجعة" />
+          </div>
+
+          <div class="summary-content">
+            <p>قيد المراجعة</p>
+            <h2>2</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="event-summary-card accepted">
+          <div class="summary-icon">
+            <img src="./images/Background%20(6).png" alt="مقبولة ومنشورة" />
+          </div>
+
+          <div class="summary-content">
+            <p>مقبولة ومنشورة</p>
+            <h2>7</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+        <article class="event-summary-card total">
+          <div class="summary-icon">
+            <img src="./images/Background%20(7).png" alt="إجمالي الفعاليات" />
+          </div>
+
+          <div class="summary-content">
+            <p>إجمالي الفعاليات</p>
+            <h2>10</h2>
+            <a href="#">عرض التفاصيل</a>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Filters -->
+      <section class="events-filter-box">
+
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="text" placeholder="ابحث عن فعالية..." />
+        </div>
+
+        <div class="filter-tabs">
+          <button class="filter-tab active">الكل</button>
+          <button class="filter-tab">منشورة</button>
+          <button class="filter-tab">قيد المراجعة</button>
+          <button class="filter-tab">منتهية</button>
+          <button class="filter-tab">مرفوضة</button>
+        </div>
+
+        <button class="view-toggle">☰</button>
+
+      </section>
+
+      <!-- Events Table -->
+      <section class="organizer-events-table">
+
+        <!-- Row 1 -->
+        <article class="organizer-event-item">
+
+          <div class="event-actions">
+            <a href="./edit-event.html" class="edit-row-btn">تعديل</a>
+            <button class="row-menu">⋮</button>
+          </div>
+
+          <span class="row-status published">منشورة</span>
+
+          <div class="item-capacity">
+            <strong>45 / 50</strong>
+            <small>مسجلين</small>
+          </div>
+
+          <div class="item-date">
+            <span>2024/06/20</span>
+            <small>10:00 ص</small>
+          </div>
+
+          <div class="item-place">
+            <span>غزة - الرمال</span>
+            <small>ملعب المدرسة</small>
+          </div>
+
+          <a href="./edit-event.html" class="item-main">
+            <img src="./images/Background.png" alt="بطولة كرة قدم للأطفال" />
+            <div>
+              <strong>بطولة كرة قدم للأطفال</strong>
+              <small class="type-green">رياضية</small>
+            </div>
+          </a>
+
+        </article>
+
+        <!-- Row 2 -->
+        <article class="organizer-event-item">
+
+          <div class="event-actions">
+            <a href="./edit-event.html" class="edit-row-btn">تعديل</a>
+            <button class="row-menu">⋮</button>
+          </div>
+
+          <span class="row-status review">قيد المراجعة</span>
+
+          <div class="item-capacity">
+            <strong>15 / 30</strong>
+            <small>مسجلين</small>
+          </div>
+
+          <div class="item-date">
+            <span>2024/06/25</span>
+            <small>04:00 م</small>
+          </div>
+
+          <div class="item-place">
+            <span>غزة - الشجاعية</span>
+            <small>مركز الفنون الثقافي</small>
+          </div>
+
+          <a href="./edit-event.html" class="item-main">
+            <img src="./images/Art.png" alt="ورشة الرسم" />
+            <div>
+              <strong>ورشة مهارات الرسم</strong>
+              <small class="type-purple">فنية</small>
+            </div>
+          </a>
+
+        </article>
+
+        <!-- Row 3 -->
+        <article class="organizer-event-item">
+
+          <div class="event-actions">
+            <a href="./edit-event.html" class="edit-row-btn">تعديل</a>
+            <button class="row-menu">⋮</button>
+          </div>
+
+          <span class="row-status published">منشورة</span>
+
+          <div class="item-capacity">
+            <strong>60 / 80</strong>
+            <small>مسجلين</small>
+          </div>
+
+          <div class="item-date">
+            <span>2024/07/05</span>
+            <small>09:00 ص</small>
+          </div>
+
+          <div class="item-place">
+            <span>خان يونس</span>
+            <small>الحديقة العامة</small>
+          </div>
+
+          <a href="./edit-event.html" class="item-main">
+            <img src="./images/Family%20Day.png" alt="يوم رياضي عائلي" />
+            <div>
+              <strong>يوم رياضي عائلي</strong>
+              <small class="type-green">رياضية</small>
+            </div>
+          </a>
+
+        </article>
+
+        <!-- Row 4 -->
+        <article class="organizer-event-item">
+
+          <div class="event-actions">
+            <a href="./edit-event.html" class="edit-row-btn">تعديل</a>
+            <button class="row-menu">⋮</button>
+          </div>
+
+          <span class="row-status finished">منتهية</span>
+
+          <div class="item-capacity">
+            <strong>30 / 30</strong>
+            <small>مسجلين</small>
+          </div>
+
+          <div class="item-date">
+            <span>2024/05/10</span>
+            <small>03:00 م</small>
+          </div>
+
+          <div class="item-place">
+            <span>غزة - المنتزه</span>
+            <small>مدينة الألعاب</small>
+          </div>
+
+          <a href="./edit-event.html" class="item-main">
+            <img src="./images/Trip.png" alt="رحلة ترفيهية" />
+            <div>
+              <strong>رحلة ترفيهية للأطفال</strong>
+              <small class="type-blue">ترفيهية</small>
+            </div>
+          </a>
+
+        </article>
+
+        <!-- Row 5 -->
+        <article class="organizer-event-item">
+
+          <div class="event-actions">
+            <a href="./edit-event.html" class="edit-row-btn">تعديل</a>
+            <button class="row-menu">⋮</button>
+          </div>
+
+          <span class="row-status rejected">مرفوضة</span>
+
+          <div class="item-capacity">
+            <strong>0 / 40</strong>
+            <small>مسجلين</small>
+          </div>
+
+          <div class="item-date">
+            <span>2024/06/01</span>
+            <small>12:00 م</small>
+          </div>
+
+          <div class="item-place">
+            <span>غزة - التفاح</span>
+            <small>المركز المجتمعي</small>
+          </div>
+
+          <a href="./edit-event.html" class="item-main">
+            <img src="./images/Art.png" alt="دورة برمجة للأطفال" />
+            <div>
+              <strong>دورة برمجة للأطفال</strong>
+              <small class="type-blue">تعليمية</small>
+            </div>
+          </a>
+
+        </article>
+
+      </section>
+
+      <!-- Pagination -->
+      <section class="events-pagination">
+        <button>السابق</button>
+        <button class="active">1</button>
+        <button>2</button>
+        <button>التالي</button>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
